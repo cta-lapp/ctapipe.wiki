@@ -5,6 +5,7 @@ This repository is the public official fork of [cta-observatory/ctapipe](https:/
 * on-going developments that may lead to pull-requests to `cta-observatory/ctapipe`
 * changes that are only useful by LAPP users and thus are not meant to be integrated in `cta-observatory/ctapipe`.
 * a git branch named `lapp` providing the latest official tag of cta-observatory/ctapipe, plus LAPP pull-requests not yet merged, and LAPP internal changes.
+* a [`Dockerfile`](https://github.com/cta-lapp/ctapipe/blob/lapp/Dockerfile) to build the [`ctalapp/ctapipe`](https://hub.docker.com/r/ctalapp/ctapipe/) Docker image.
 
 # Branching model
 
