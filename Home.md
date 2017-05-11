@@ -50,3 +50,7 @@ Changes that are intended to be integrated back to `cta-observatory/ctapipe` may
 Once the pull-request has been merged, the branch can be deleted.
 
 Note: it is very important that the dedicated branch is created from `master`'s. Otherwise, if created from `lapp`'s, it will contain additional changes not meant to be merged to `cta-observatory/ctapipe`. It is also very important that the `master` branch has been synced with `cta-observatory/master` before creating the dedicated branch to reduce the risk of conflicts when creating the pull-request.
+
+## Changes for CTA LAPP only
+
+Other changes may be merged on the `lapp` branch. Of course you are free to use disposable branches to isolate your developments.
