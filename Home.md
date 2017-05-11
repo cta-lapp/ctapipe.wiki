@@ -16,15 +16,15 @@ This repository is the public official fork of [cta-observatory/ctapipe](https:/
 ## `master` branch synchronization
 
 The `master` branch must be kept in sync with `cta-observatory/ctapipe`'s.:
-    ```
+   
     git remote -v | grep -q '^upstream' || git remote add upstream https://github.com/cta-observatory/ctapipe
 
     git fetch upstream
     git checkout master
     git merge upstream/master
     git push origin
-    ```
-    For more information, please refer to [GitHub documentation](https://help.github.com/articles/syncing-a-fork/)
+
+For more information, please refer to [GitHub documentation](https://help.github.com/articles/syncing-a-fork/)
 
 ## `lapp` branch synchronization
 * When a new tag is created on `cta-observatory/ctapipe`, the `lapp` branch synced to this tag:
